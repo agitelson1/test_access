@@ -1,0 +1,4 @@
+django==1.10.3
+pillow==3.3.0
+gunicorn==19.6.0
+sorl-thumbnail==12.3
